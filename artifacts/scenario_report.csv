@@ -1,0 +1,5 @@
+scenario_key,scenario_label_fr,classic_c1_latency_ms,ai_c1_latency_ms,latency_reduction_pct,classic_c1_pdr_pct,ai_c1_pdr_pct,pdr_gain_pts,classic_c1_dropped_total,ai_c1_dropped_total,bandwidth_saved_pct,mobile_cost_saved_pct,ai_detection_accuracy_pct,ai_avg_inference_ms
+S1_Normal,S1 : Normal,32.4,18.5,42.9,99.61,99.74,0.13,3,2,0.0,100.0,100.0,0.377
+S2_Congestion,S2 : Congestion,237.8,17.92,92.5,63.31,99.19,35.88,708,16,63.7,100.0,98.0,0.421
+S3_Degradation_Lien,S3 : Dégradation CPL,189.3,22.46,88.1,77.0,100.0,23.0,256,0,0.0,81.9,100.0,0.419
+S4_Attaque_DoS,S4 : Attaque DoS,238.73,17.03,92.9,33.2,99.48,66.28,507,4,82.3,100.0,100.0,0.426
